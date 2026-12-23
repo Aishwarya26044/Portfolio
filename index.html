@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Aishwarya Anand Shinde — MCA student and BCA graduate from Pune specializing in Python, full-stack web development, Angular, TypeScript, and database integration."
+  />
+  <meta name="author" content="Aishwarya Anand Shinde" />
+  <title>Aishwarya Anand Shinde | Software Developer Portfolio</title>
+
+  <!-- Favicon (minimal AS monogram) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%238b5cf6'/%3E%3Cstop offset='100%25' stop-color='%2338bdf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='700' fill='%23ffffff'%3EAS%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Fonts: Plus Jakarta Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Prevent theme flash on load -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient pastel background accents -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="blob blob-violet"></div>
+    <div class="blob blob-sky"></div>
+    <div class="blob blob-blush"></div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Aishwarya Anand Shinde — Home">
+        <span class="brand-mark" aria-hidden="true">AS</span>
+        <span class="brand-text">Aishwarya<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+          title="Toggle light/dark mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link">About</a></li>
+          <li><a href="#education" class="mobile-nav-link">Education</a></li>
+          <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+          <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>MCA Student &amp; Aspiring Software Developer</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Aishwarya Anand Shinde</span>.
+          </h1>
+
+          <p class="hero-subtitle">
+            Turning complex problems into clean, practical web applications—backed by Python, modern frontend tech, and solid database integration.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social links">
+            <a
+              href="mailto:Aishwarya260404@gmail.com"
+              class="social-icon"
+              aria-label="Send an email to Aishwarya"
+              title="Email: Aishwarya260404@gmail.com"
+            >
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+            <a
+              href="https://linkedin.com/in/aishwarya-shinde-5a1235322"
+              class="social-icon"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Aishwarya on LinkedIn"
+              title="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect width="4" height="12" x="2" y="9"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a
+              href="https://github.com/Aishwarya26044"
+              class="social-icon"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Aishwarya on GitHub"
+              title="GitHub"
+            >
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+            </a>
+            <span class="social-divider" aria-hidden="true"></span>
+            <span class="hero-location mono">Pune, India</span>
+          </div>
+        </div>
+
+        <!-- Profile Picture Placeholder Frame -->
+        <div class="hero-media reveal reveal-delay-1">
+          <div class="avatar-showcase">
+            <div class="avatar-ring" aria-hidden="true"></div>
+            <div class="avatar-frame">
+              <!--
+                REPLACE PROFILE PHOTO:
+                Save your professional headshot as assets/profile.jpg (or .png/.webp)
+                and update the src attribute below to "assets/profile.jpg".
+              -->
+              <img
+                src="assets/profile.jpeg"
+                alt="Aishwarya Anand Shinde"
+                class="avatar-img"
+                width="360"
+                height="360"
+                fetchpriority="high"
+              />
+            </div>
+
+            <!-- Floating soft accent badges -->
+            <div class="floating-chip chip-top" aria-hidden="true">
+              <span class="chip-dot chip-dot-violet"></span>
+              <span class="mono">Python &middot; Full-Stack</span>
+            </div>
+            <div class="floating-chip chip-bottom" aria-hidden="true">
+              <span class="chip-dot chip-dot-mint"></span>
+              <span class="mono">Angular &middot; TypeScript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">01 / About Me</span>
+          <h2 class="section-title">Curious builder, clean-code enthusiast</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-bio-card reveal">
+            <p class="about-bio-text">
+              Hi, I'm Aishwarya—an MCA student and BCA graduate from Pune who loves turning complex problems into clean, practical web applications. With a strong foundation in Python, core computer science, and both frontend and backend web development, I enjoy building user-focused solutions backed by solid database integration. I'm a curious, quick learner always looking to sharpen my skills and create efficient software that actually makes a difference.
+            </p>
+            <div class="about-highlights">
+              <span class="pill-tag tag-violet">Full-Stack Focus</span>
+              <span class="pill-tag tag-sky">Python &amp; Web</span>
+              <span class="pill-tag tag-mint">Quick Learner</span>
+            </div>
+          </div>
+
+          <div class="stats-stack">
+            <article class="glass-card stat-card stat-violet reveal reveal-delay-1">
+              <div class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <h3 class="stat-value">Based in Pune</h3>
+                <p class="stat-label">Maharashtra, India &middot; Open to hybrid &amp; remote</p>
+              </div>
+            </article>
+
+            <article class="glass-card stat-card stat-sky reveal reveal-delay-2">
+              <div class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="stat-value">2 MCA Projects Built</h3>
+                <p class="stat-label">AI interview platform &amp; task manager system</p>
+              </div>
+            </article>
+
+            <article class="glass-card stat-card stat-mint reveal reveal-delay-3">
+              <div class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="stat-value">Open to Internships &amp; Roles</h3>
+                <p class="stat-label">Software dev internships, entry-level &amp; collabs</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">02 / Education</span>
+          <h2 class="section-title">Academic foundation</h2>
+          <p class="section-subtitle">Building strong computer science fundamentals and hands-on application development experience.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker marker-violet" aria-hidden="true"></div>
+            <div class="glass-card education-card">
+              <div class="education-top">
+                <span class="degree-badge badge-violet mono">Postgraduate &middot; MCA</span>
+                <span class="education-year mono">2025 – 2027</span>
+              </div>
+              <h3 class="education-degree">Master of Computer Applications (MCA)</h3>
+              <p class="education-school">Institute of Management and Career Courses, Pune</p>
+              <p class="education-meta">Advancing expertise in full-stack architecture, AI-powered applications, DBMS, and software engineering practices.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal reveal-delay-1">
+            <div class="timeline-marker marker-sky" aria-hidden="true"></div>
+            <div class="glass-card education-card">
+              <div class="education-top">
+                <span class="degree-badge badge-sky mono">Undergraduate &middot; BCA</span>
+                <span class="education-year mono">2022 – 2025</span>
+              </div>
+              <h3 class="education-degree">Bachelor of Computer Applications (BCA)</h3>
+              <p class="education-school">Kaveri College of Arts, Science &amp; Commerce, Pune</p>
+              <p class="education-meta">Developed core foundations in programming, web technologies, data structures, and relational database systems.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">03 / Projects</span>
+          <h2 class="section-title">Featured work</h2>
+          <p class="section-subtitle">Practical applications combining clean user interfaces, backend logic, and thoughtful problem solving.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Featured Project 1: Medha AI -->
+          <article class="glass-card project-card reveal">
+            <div class="project-visual visual-medha">
+              <img
+                src="assets/medha-ai-preview.png"
+                alt="Medha AI interview preparation platform dashboard screenshot"
+                class="project-screenshot"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-badge badge-violet mono">2025 – Present &middot; MCA Project</span>
+                <span class="project-index mono">01</span>
+              </div>
+
+              <h3 class="project-title">Medha AI — Smart Interview Preparation Platform</h3>
+
+              <p class="project-description">
+                An AI-driven technical and behavioral mock interview platform designed to help candidates prepare with real-time feedback, voice synthesis, and performance analytics. Dynamically generates role-specific coding and conceptual questions, evaluates candidate answers in real time, and simulates a realistic interview environment using Text-to-Speech (TTS) and Speech-to-Text (STT) via Google Gemini.
+              </p>
+
+              <ul class="tag-list" aria-label="Medha AI key highlights">
+                <li class="pill-tag tag-violet mono">AI / Google Gemini</li>
+                <li class="pill-tag tag-sky mono">TTS &amp; STT</li>
+                <li class="pill-tag tag-mint mono">Real-Time Evaluation</li>
+                <li class="pill-tag tag-blush mono">Full-Stack</li>
+              </ul>
+
+              <div class="project-links">
+                <a
+                  href="https://github.com/Aishwarya26044/Medha-ai"
+                  class="project-link link-secondary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                    <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a
+                  href="https://medha-ai-iota.vercel.app"
+                  class="project-link link-primary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 3h6v6"></path>
+                    <path d="M10 14 21 3"></path>
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  </svg>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured Project 2: Student Task Manager System -->
+          <article class="glass-card project-card reveal reveal-delay-1">
+            <div class="project-visual visual-tasks">
+              <img
+                src="assets/task-manager-preview.png"
+                alt="Student Task Manager System admin dashboard screenshot"
+                class="project-screenshot"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-badge badge-sky mono">MCA Project</span>
+                <span class="project-index mono">02</span>
+              </div>
+
+              <h3 class="project-title">Student Task Manager System</h3>
+
+              <p class="project-description">
+                A web-based application built to help students organize academic tasks, manage assignments, and monitor submission deadlines efficiently. Features responsive, user-friendly interfaces, database connectivity for storing/retrieving/updating records, task creation, deadline tracking, status updates, and admin-side management to streamline academic record maintenance.
+              </p>
+
+              <ul class="tag-list" aria-label="Student Task Manager key highlights">
+                <li class="pill-tag tag-sky mono">HTML / CSS / JS</li>
+                <li class="pill-tag tag-mint mono">Database Integration</li>
+                <li class="pill-tag tag-violet mono">Admin Management</li>
+                <li class="pill-tag tag-blush mono">Responsive UI</li>
+              </ul>
+
+              <div class="project-links">
+                <a
+                  href="https://github.com/Aishwarya26044/Student-task-manager"
+                  class="project-link link-secondary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                    <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a
+                  href="https://student-task-manager-tawny-alpha.vercel.app"
+                  class="project-link link-primary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 3h6v6"></path>
+                    <path d="M10 14 21 3"></path>
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  </svg>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Expertise Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">04 / Skills &amp; Expertise</span>
+          <h2 class="section-title">Tools &amp; technologies I work with</h2>
+          <p class="section-subtitle">A balanced blend of programming fundamentals, modern web development, and collaborative strengths.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="glass-card skill-card skill-violet reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m18 16 4-4-4-4"></path>
+                  <path d="m6 8-4 4 4 4"></path>
+                  <path d="m14.5 4-5 16"></path>
+                </svg>
+              </div>
+              <h3 class="skill-category">Programming Languages</h3>
+            </div>
+            <ul class="skill-pills">
+              <li class="skill-pill mono">Python</li>
+              <li class="skill-pill mono">Java (Basic)</li>
+            </ul>
+          </article>
+
+          <article class="glass-card skill-card skill-sky reveal reveal-delay-1">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="18" height="18" x="3" y="3" rx="2"></rect>
+                  <path d="M3 9h18"></path>
+                  <path d="M9 21V9"></path>
+                </svg>
+              </div>
+              <h3 class="skill-category">Technologies</h3>
+            </div>
+            <ul class="skill-pills">
+              <li class="skill-pill mono">DBMS</li>
+              <li class="skill-pill mono">Angular</li>
+              <li class="skill-pill mono">Data Structures &amp; Algorithms (DSA)</li>
+              <li class="skill-pill mono">Web Technologies</li>
+              <li class="skill-pill mono">TypeScript</li>
+            </ul>
+          </article>
+
+          <article class="glass-card skill-card skill-mint reveal reveal-delay-2">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </div>
+              <h3 class="skill-category">Developer Tools</h3>
+            </div>
+            <ul class="skill-pills">
+              <li class="skill-pill mono">VS Code</li>
+              <li class="skill-pill mono">PyCharm</li>
+              <li class="skill-pill mono">IDLE</li>
+              <li class="skill-pill mono">SQL Workbench</li>
+            </ul>
+          </article>
+
+          <article class="glass-card skill-card skill-blush reveal reveal-delay-3">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <h3 class="skill-category">Soft Skills</h3>
+            </div>
+            <ul class="skill-pills">
+              <li class="skill-pill">Problem Solving</li>
+              <li class="skill-pill">Logical Thinking</li>
+              <li class="skill-pill">Teamwork</li>
+              <li class="skill-pill">Communication</li>
+              <li class="skill-pill">Adaptability</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- What I'm Open To (Opportunities Section) -->
+    <section id="opportunities" class="section">
+      <div class="container">
+        <div class="opportunities-banner reveal">
+          <div class="section-header compact">
+            <span class="section-kicker mono">05 / Opportunities</span>
+            <h2 class="section-title">What I'm open to</h2>
+            <p class="section-subtitle">Excited to learn from experienced teams, ship real features, and collaborate on meaningful products.</p>
+          </div>
+
+          <div class="opportunities-grid">
+            <article class="opp-card">
+              <div class="opp-icon icon-violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+              </div>
+              <h3>Software Development Internships</h3>
+              <p>Ready to contribute to real-world web and backend projects.</p>
+            </article>
+
+            <article class="opp-card">
+              <div class="opp-icon icon-sky" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+                </svg>
+              </div>
+              <h3>Entry-Level Developer Roles</h3>
+              <p>Seeking opportunities to grow in Python, full-stack web development, or Angular/TypeScript.</p>
+            </article>
+
+            <article class="opp-card">
+              <div class="opp-icon icon-mint" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 6.1H3"></path>
+                  <path d="M21 12.1H3"></path>
+                  <path d="M15.1 18H3"></path>
+                </svg>
+              </div>
+              <h3>Collaborative Projects</h3>
+              <p>Open to teaming up on innovative, user-focused software and AI-driven tools.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">06 / Contact</span>
+          <h2 class="section-title">Let's connect and build something great together.</h2>
+          <p class="section-subtitle">Whether it's an internship, a junior developer opportunity, or a fun project idea—my inbox is always open.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <div class="glass-card contact-card">
+              <a href="mailto:Aishwarya260404@gmail.com" class="contact-card-link">
+                <span class="contact-icon icon-violet" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </span>
+                <span class="contact-details">
+                  <span class="contact-label mono">Email</span>
+                  <span class="contact-value">Aishwarya260404@gmail.com</span>
+                </span>
+              </a>
+              <button
+                type="button"
+                class="copy-btn"
+                id="copy-email-btn"
+                data-email="Aishwarya260404@gmail.com"
+                aria-label="Copy email address"
+                title="Copy email"
+              >
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                </svg>
+                <span>Copy</span>
+              </button>
+            </div>
+
+            <a
+              href="https://linkedin.com/in/aishwarya-shinde-5a1235322"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="glass-card contact-card contact-card-link"
+            >
+              <span class="contact-icon icon-sky" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect width="4" height="12" x="2" y="9"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </span>
+              <span class="contact-details">
+                <span class="contact-label mono">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/aishwarya-shinde-5a1235322</span>
+              </span>
+              <svg class="contact-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+
+            <a
+              href="https://github.com/Aishwarya26044"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="glass-card contact-card contact-card-link"
+            >
+              <span class="contact-icon icon-mint" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+              </span>
+              <span class="contact-details">
+                <span class="contact-label mono">GitHub</span>
+                <span class="contact-value">github.com/Aishwarya26044</span>
+              </span>
+              <svg class="contact-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Optional Contact Form -->
+          <form class="glass-card contact-form reveal reveal-delay-1" id="contact-form" novalidate>
+            <h3 class="form-title">Send a quick message</h3>
+            <p class="form-note">Submitting opens a pre-filled email draft to Aishwarya.</p>
+
+            <div class="form-group">
+              <label for="sender-name">Name</label>
+              <input
+                type="text"
+                id="sender-name"
+                name="name"
+                placeholder="Your name"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-email">Email</label>
+              <input
+                type="email"
+                id="sender-email"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                placeholder="Hi Aishwarya, I'd love to connect about..."
+                required
+              ></textarea>
+            </div>
+
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4Z"></path>
+                <path d="M22 2 11 13"></path>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Aishwarya Anand Shinde. Built with curiosity &amp; clean code.</p>
+      <a href="#home" class="back-to-top mono" aria-label="Back to top">
+        <span>Back to top</span>
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Toast Notification (for Copy Email & placeholder links) -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

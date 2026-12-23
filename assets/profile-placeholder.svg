@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-labelledby="title desc">
+  <title id="title">Profile photo placeholder for Aishwarya Anand Shinde</title>
+  <desc>Soft pastel monogram placeholder portrait with gentle violet, sky blue, and blush gradients. Replace this file or update the img src in index.html with a professional headshot.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ede9fe" />
+      <stop offset="50%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#fce7f3" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="25%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="80%" cy="76%" r="50%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb3" cx="72%" cy="24%" r="36%">
+      <stop offset="0%" stop-color="#f9a8d4" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#f9a8d4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="silhouetteGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.22" />
+    </linearGradient>
+    <linearGradient id="monogramGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6d28d9" />
+      <stop offset="55%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#bgGrad)" />
+  <rect width="480" height="480" fill="url(#orb1)" />
+  <rect width="480" height="480" fill="url(#orb2)" />
+  <rect width="480" height="480" fill="url(#orb3)" />
+
+  <!-- Subtle decorative concentric rings -->
+  <circle cx="240" cy="240" r="188" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="6 8" />
+  <circle cx="240" cy="240" r="142" fill="none" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1.5" />
+
+  <!-- Soft geometric portrait silhouette -->
+  <circle cx="240" cy="184" r="66" fill="url(#silhouetteGrad)" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2" />
+  <path d="M116 402 C116 322, 170 278, 240 278 C310 278, 364 322, 364 402" fill="url(#silhouetteGrad)" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Minimal AS monogram -->
+  <text x="240" y="198" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.03em" fill="url(#monogramGrad)">AS</text>
+
+  <!-- Subtle replaceable photo badge -->
+  <g transform="translate(132, 336)">
+    <rect width="216" height="42" rx="21" fill="#ffffff" fill-opacity="0.86" />
+    <circle cx="24" cy="21" r="10" fill="#ede9fe" />
+    <path d="M19 24 L22.5 20 L25 23 L27 21 L29 24 Z" fill="#6d28d9" />
+    <circle cx="26.5" cy="18" r="1.6" fill="#6d28d9" />
+    <text x="116" y="25.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="500" fill="#4c1d95">Add profile photo</text>
+  </g>
+</svg>
